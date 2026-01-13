@@ -1,0 +1,10 @@
+{
+  "SolutionId": "372cec3c-6961-42f3-8b53-2978957f7cc4",
+  "Projects": [
+    {
+      "Id": "c96fca73-6e53-4c68-803f-9e04cd52fdc5",
+      "Type": "ProcessOrchestration",
+      "ProjectRelativePath": "Agentic Process/project.uiproj"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:uipath="http://uipath.org/schema/bpmn" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="x-uipath-initial-diagram" targetNamespace="http://www.omg.org/spec/BPMN/20100524/MODEL" exporter="UiPath Studio Web (https://uipath.com)" exporterVersion="ed651f2b">
+  <bpmn:process id="Process_1" name="Process" isExecutable="false">
+    <bpmn:extensionElements>
+      <uipath:migrationVersion version="7" />
+    </bpmn:extensionElements>
+    <bpmn:startEvent id="Event_start" name="Start event">
+      <bpmn:extensionElements>
+        <uipath:entryPointId value="90185642-2b1c-4f1b-b75a-e7c8331f2796" />
+      </bpmn:extensionElements>
+      <bpmn:outgoing>edge_Event_start-Activity_dvYNkd</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="Activity_dvYNkd">
+      <bpmn:incoming>edge_Event_start-Activity_dvYNkd</bpmn:incoming>
+      <bpmn:outgoing>edge_Activity_dvYNkd-Event_v7t9K4</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="Event_v7t9K4">
+      <bpmn:incoming>edge_Activity_dvYNkd-Event_v7t9K4</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="edge_Event_start-Activity_dvYNkd" sourceRef="Event_start" targetRef="Activity_dvYNkd" />
+    <bpmn:sequenceFlow id="edge_Activity_dvYNkd-Event_v7t9K4" sourceRef="Activity_dvYNkd" targetRef="Event_v7t9K4" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="BPMNDiagram_1">
+    <bpmndi:BPMNPlane id="BPMNPlane_1" bpmnElement="Process_1">
+      <bpmndi:BPMNShape id="S_Event_start" bpmnElement="Event_start">
+        <dc:Bounds x="260" y="200" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="260" y="241" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Activity_dvYNkd" bpmnElement="Activity_dvYNkd">
+        <dc:Bounds x="346" y="178" width="100" height="80" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="346" y="263" width="100" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="S_Event_v7t9K4" bpmnElement="Event_v7t9K4">
+        <dc:Bounds x="496" y="200" width="36" height="36" />
+        <bpmndi:BPMNLabel>
+          <dc:Bounds x="496" y="241" width="36" height="14" />
+        </bpmndi:BPMNLabel>
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Event_start-Activity_dvYNkd" bpmnElement="edge_Event_start-Activity_dvYNkd">
+        <di:waypoint x="296" y="218" />
+        <di:waypoint x="346" y="218" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="BPMNEdge_edge_Activity_dvYNkd-Event_v7t9K4" bpmnElement="edge_Activity_dvYNkd-Event_v7t9K4">
+        <di:waypoint x="446" y="218" />
+        <di:waypoint x="496" y="218" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

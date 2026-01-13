@@ -5,6 +5,11 @@
       "Id": "c96fca73-6e53-4c68-803f-9e04cd52fdc5",
       "Type": "ProcessOrchestration",
       "ProjectRelativePath": "Agentic Process/project.uiproj"
+    },
+    {
+      "Id": "05444190-c3fc-469c-aec2-1110cca02025",
+      "Type": "Agent",
+      "ProjectRelativePath": "WeatherAgent/project.uiproj"
     }
   ]
 }
